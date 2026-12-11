@@ -62,6 +62,8 @@ a{color:inherit;text-decoration:none}
 h1,h2,h3{margin:0;line-height:1.25;font-weight:800;letter-spacing:-.5px}
 p{margin:0}
 ::selection{background:var(--gold);color:#0a0806}
+/* مؤقت: مفيش رقم متأكد للمحل، فبنخفي أي حاجة بتفتح مكالمة أو واتساب */
+.no-phone [data-tel],.no-phone [data-wa],.no-phone .phone-row,.no-phone .band-cta{display:none!important}
 
 /* grain + vignette */
 .grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
@@ -340,7 +342,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
       <a href="#wholesale">الجملة</a>
       <a href="#visit">فين تلاقينا</a>
     </nav>
-    <a class="btn btn-gold nav-cta" data-wa href="https://wa.me/201033802408" target="_blank" rel="noopener">
+    <a class="btn btn-gold nav-cta" data-wa target="_blank" rel="noopener">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2Zm5.76 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.8-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.4-.14-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.15.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.75 1.24 1.62 2.01 1.11 1 2.05 1.31 2.34 1.46.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.13.07.75-.17 1.43Z"/></svg>
       اطلب على واتساب
     </a>
@@ -357,7 +359,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
       <h1 class="rv">بن محمّص طازة،<br>ومطحون <em>قدامك</em>.</h1>
       <p class="hero-sub rv">مطحن بن لوكو. بن بيتحمّص عندنا في المحل، وبيتطحن في اللحظة اللي بتاخده فيها، عشان الكوباية توصلك بطعمها اللي يستاهل. توصيل جوه 6 أكتوبر، وجملة من 5 كيلو.</p>
       <div class="hero-cta rv">
-        <a class="btn btn-gold" data-wa href="https://wa.me/201033802408" target="_blank" rel="noopener">اطلب على واتساب</a>
+        <a class="btn btn-gold" data-wa target="_blank" rel="noopener">اطلب على واتساب</a>
         <a class="btn btn-ghost" href="https://www.google.com/maps/place/%D9%85%D8%B7%D8%AD%D9%86+%D8%A8%D9%86+%D9%84%D9%88%D9%83%D9%88+Loco+Spciality+Coffee%E2%80%AD/@29.9661987,30.9083295,17z/data=!3m1!4b1!4m6!3m5!1s0x14585700726d95e1:0xc9557a402262ab79!8m2!3d29.9661987!4d30.9083295!16s%2Fg%2F11yrch75k2" target="_blank" rel="noopener">شوفنا على الخريطة</a>
       </div>
       <div class="hero-facts rv">
@@ -466,8 +468,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
           <h2>محتاج بن لمشروعك؟</h2>
           <p>بنحمّص ونطحن بالجملة للمقاهي والكافيهات والمشاريع، من 5 كيلو وطالع. كلمنا وقولنا احتياجك وإحنا نظبطهالك.</p>
           <div class="band-cta">
-            <a class="btn btn-gold" data-wa href="https://wa.me/201033802408" target="_blank" rel="noopener">كلمنا على واتساب</a>
-            <a class="btn btn-ghost" data-tel href="tel:+201033802408">01033802408</a>
+            <a class="btn btn-gold" data-wa target="_blank" rel="noopener">كلمنا على واتساب</a>
+            <a class="btn btn-ghost" data-tel></a>
           </div>
         </div>
         <div class="band-img">
@@ -498,7 +500,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
         </div>
         <div class="row">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg></div>
-          <div><div class="k">تليفون</div><div class="v"><a data-tel href="tel:+201033802408" dir="ltr">01033802408</a></div></div>
+          <div class="phone-row"><div class="k">تليفون</div><div class="v"><a data-tel dir="ltr"></a></div></div>
         </div>
         <div class="hero-cta" style="margin-top:26px">
           <a class="btn btn-gold" href="https://www.google.com/maps/place/%D9%85%D8%B7%D8%AD%D9%86+%D8%A8%D9%86+%D9%84%D9%88%D9%83%D9%88+Loco+Spciality+Coffee%E2%80%AD/@29.9661987,30.9083295,17z/data=!3m1!4b1!4m6!3m5!1s0x14585700726d95e1:0xc9557a402262ab79!8m2!3d29.9661987!4d30.9083295!16s%2Fg%2F11yrch75k2" target="_blank" rel="noopener">افتح في جوجل ماب</a>
@@ -548,8 +550,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
       </div>
       <div class="col">
         <b style="color:#e6d9c9">تواصل</b>
-        <a data-tel href="tel:+201033802408" dir="ltr">01033802408</a>
-        <a data-wa href="https://wa.me/201033802408" target="_blank" rel="noopener">واتساب</a>
+        <a data-tel dir="ltr"></a>
+        <a data-wa target="_blank" rel="noopener">واتساب</a>
         <a href="https://www.google.com/maps/place/%D9%85%D8%B7%D8%AD%D9%86+%D8%A8%D9%86+%D9%84%D9%88%D9%83%D9%88+Loco+Spciality+Coffee%E2%80%AD/@29.9661987,30.9083295,17z/data=!3m1!4b1!4m6!3m5!1s0x14585700726d95e1:0xc9557a402262ab79!8m2!3d29.9661987!4d30.9083295!16s%2Fg%2F11yrch75k2" target="_blank" rel="noopener">جوجل ماب</a>
       </div>
       <div class="col">
@@ -581,7 +583,6 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
     "https://lenkxclinics.github.io/loco-coffee/hero.jpg",
     "https://lenkxclinics.github.io/loco-coffee/sack.jpg"
   ],
-  "telephone": "+201033802408",
   "hasMap": "https://www.google.com/maps/place/%D9%85%D8%B7%D8%AD%D9%86+%D8%A8%D9%86+%D9%84%D9%88%D9%83%D9%88+Loco+Spciality+Coffee%E2%80%AD/@29.9661987,30.9083295,17z/data=!3m1!4b1!4m6!3m5!1s0x14585700726d95e1:0xc9557a402262ab79!8m2!3d29.9661987!4d30.9083295!16s%2Fg%2F11yrch75k2",
   "sameAs": [
     "https://www.google.com/maps/place/%D9%85%D8%B7%D8%AD%D9%86+%D8%A8%D9%86+%D9%84%D9%88%D9%83%D9%88+Loco+Spciality+Coffee%E2%80%AD/@29.9661987,30.9083295,17z/data=!3m1!4b1!4m6!3m5!1s0x14585700726d95e1:0xc9557a402262ab79!8m2!3d29.9661987!4d30.9083295!16s%2Fg%2F11yrch75k2",
@@ -613,13 +614,21 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px;back
 (function(){
   /* ====== بيانات المحل: غيّر الأرقام من هنا وبس ====== */
   var SHOP = {
-    phone:     '01033802408',      // الرقم زي ما يظهر مكتوب على الصفحة
-    phoneIntl: '+201033802408',    // نفس الرقم بصيغة دولية للمكالمة
-    whatsapp:  '201033802408'      // رقم الواتس بصيغة دولية بدون +
+    /* الرقم لسه مش متأكد: سيب القيم فاضية. لما يتأكد، حط الرقم هنا وبس
+       (phone زي ما يظهر، phoneIntl بصيغة دولية، whatsapp بدون +)
+       وبكده كل أزرار الواتس والتليفون ترجع تظهر لوحدها. */
+    phone:     '',
+    phoneIntl: '',
+    whatsapp:  ''
   };
   /* ================================================== */
 
   function applyShop(){
+    if(!SHOP.whatsapp || !SHOP.phoneIntl){
+      /* مفيش رقم متأكد: منعرضش رقم ولا بنفتح واتساب ولا مكالمة */
+      document.documentElement.classList.add('no-phone');
+      return;
+    }
     Array.prototype.forEach.call(document.querySelectorAll('[data-tel]'),function(a){
       a.setAttribute('href','tel:'+SHOP.phoneIntl); a.textContent=SHOP.phone;
     });
